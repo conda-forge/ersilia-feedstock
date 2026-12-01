@@ -1,5 +1,5 @@
 {% set name = "ersilia" %}
-{% set version = "0.1.64" %}
+{% set version = "0.1.65" %}
 {% set python_min = "3.10" %}
 
 package:
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://github.com/ersilia-os/ersilia/archive/v{{ version }}.tar.gz
-  sha256: 75874454246ab90f8eaaab652a6543148128dd560d1f82f762d3597b74d842b8
+  sha256: ffefe93b296d090983368d67e4d03bae91655636d18602c2ed258f0aa4aa984d
 
 build:
   entry_points:
